@@ -1,7 +1,7 @@
 title: "AI Roleplay Starter Kit"
 description: "Copy-paste AI roleplay openers, character templates, an AI memory test and language-practice prompts. Full guides at https://aibotchatting.com."
 url: "https://chatbratai.github.io"
-baseurl: "/ai-roleplay-starter-kit"
+baseurl: "/ai-roleplay-prompts"
 theme: jekyll-theme-cayman
 plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-relative-links]
 relative_links:
